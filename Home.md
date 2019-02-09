@@ -9,7 +9,6 @@ Inspired by MVI or Model View Intent.
 ### Kaskade is:
 * **Modular** - add modules as you need
 * **Extendable** - create user defined `Reducers`
-* **Agnostic** - does not dictate architectural decision
 * **Unidirectional** - data flows in one direction
 * **Predictable** - control on `state` changes and `action` triggers
 * **DSL** - easy to setup DSL to get started

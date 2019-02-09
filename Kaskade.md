@@ -1,4 +1,4 @@
-Kaskade is a predictable state container with simplicity in mind. It does not rely on external dependency to enforce the unidirectional flow.
+Kaskade is a predictable state container with simplicity in mind. It does not rely on external dependency to enforce the unidirectional flow. It has three main components which are the **Action**, **State**, and **Reducer**. It takes the actions and pass them to the reducer with the current state to output a new state.
 
 ## Main Components
 ### Action

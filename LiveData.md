@@ -8,4 +8,4 @@ It has a **[Dam](https://github.com/gumil/Kaskade/wiki/Flow)** counterpart `DamL
 kaskade.stateDamLiveData()
 ```
 
-In Android, always consider using LiveData as it has lifecycle support to avoid memory leaks.
+In Android, always consider using `LiveData` as it has lifecycle support to avoid memory leaks. Note that `LiveData` does not handle `SingleEvents` and a `DamLiveData` must be used for this case.

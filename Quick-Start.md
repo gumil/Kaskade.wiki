@@ -45,3 +45,16 @@ on<TodoAction.Refresh> {
 }
 ```
 The reducer simply just outputs a new `TodoState.OnLoaded` regardless of the previous state. This also runs synchronously. For async operations, Kaskade has modules for RxJava and Coroutines.
+
+### Executing Actions
+```kotlin
+kaskade.process(TodoAction.Refresh)
+```
+This sample starts the Kaskade with the action `Refresh`
+### Listening to States
+```kotlin
+kaskade.onStateChanged = {
+    render(it)
+}
+```
+To listen to states we use the `onStateChanged` function. In this example, every time the client receives a state it calls the render function.

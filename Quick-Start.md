@@ -44,7 +44,7 @@ on<TodoAction.Refresh> {
     TodoState.OnLoaded(todoRepository.getToDoItems())
 }
 ```
-The reducer simply just outputs a new `TodoState.OnLoaded` regardless of the previous state. This also runs synchronously. For async operations, Kaskade has modules for RxJava and Coroutines.
+The reducer simply just outputs a new `TodoState.OnLoaded` regardless of the previous state. This also runs synchronously. For async operations, Kaskade has modules for [RxJava](https://github.com/gumil/Kaskade/wiki/RxJava) and [Coroutines](https://github.com/gumil/Kaskade/wiki/Coroutines).
 
 ### Executing Actions
 ```kotlin

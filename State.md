@@ -41,7 +41,7 @@ kaskade.onStateChanged = {
 ```
 While `onStateChanged` is not yet assigned, Kaskade enqueues states and dequeues them after assigning `onStateChanged`.
 
-To make listening states easier there are extension functions to listen to states using **Android LiveData**, **RxJava Observables**, and **Flow**.
+To make listening states easier there are extension functions to listen to states using **[Android LiveData](https://github.com/gumil/Kaskade/wiki/LiveData)**, **[RxJava Observables](https://github.com/gumil/Kaskade/wiki/RxJava)**, and **[Flow](https://github.com/gumil/Kaskade/wiki/Flow)**.
 
 ### Single live event
 There's a type in Kaskade to indicate that a state should only happen once and should not be considered in `Reducers`. A common example is an `Error` state where you only show a `Toast` or `Snackbar`.

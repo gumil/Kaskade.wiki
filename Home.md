@@ -4,9 +4,10 @@ The name comes from cascade, a waterfall, which reflects the objective of the li
 
 Inspired by MVI or Model View Intent.
 
-![](https://raw.githubusercontent.com/gumil/Kaskade/master/art/kaskade.png)
+![](https://raw.githubusercontent.com/gumil/Kaskade/master/art/kaskade.svg?sanitize=true)
 
 ### Kaskade is:
+* **Lightweight** - does not have external dependencies
 * **Modular** - add modules as you need
 * **Extendable** - create user defined `Reducers`
 * **Unidirectional** - data flows in one direction

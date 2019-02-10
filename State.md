@@ -30,7 +30,7 @@ Kaskade.create<Action, State>(InitalState()) {
     . . .
 }
 ```
-This is important in handling process death in Android.
+This is important in handling [process death in Android](https://github.com/gumil/Kaskade/wiki/Android).
 
 ### Listening to states
 Kaskade exposes `onStateChanged` function that can be used to listen to states every time a state is emitted by a reducer.

@@ -27,4 +27,4 @@ sealed class SampleState : State {
 Saved values in a `DamFlow` are emitted when the flow is subscribed again.
 
 ### LiveData
-For more information see **LiveData** section
+For more information see **[LiveData](https://github.com/gumil/Kaskade/wiki/LiveData)** section
